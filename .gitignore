@@ -1,0 +1,6 @@
+agy-*.log
+concepts/
+spec-concepts.md
+spec-build.md
+test/
+*.zip
